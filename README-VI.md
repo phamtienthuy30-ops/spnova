@@ -5,7 +5,7 @@ nên bạn cần build trên máy của bạn.
 
 ## Build
 1. Cần JDK 21.
-2. Hai dòng `yarn_mappings` và `fabric_version` đã được điền sẵn trong `gradle.properties`.
+2. Mở `gradle.properties`, điền 2 dòng `yarn_mappings` và `fabric_version` (lấy ở https://fabricmc.net/develop, chọn 1.21.11).
 3. Chạy `./gradlew build` (Windows: `gradlew.bat build`).
 4. File jar nằm ở `build/libs/SimpleESP-1.1.0.jar` (không dùng file `-sources`). Bỏ vào `mods/` cùng Fabric API.
 
@@ -33,7 +33,7 @@ Cấu hình lưu ở `config/simpleesp.json` và `config/simpleesp_modules.json`
 - Nếu Gradle báo lỗi tên hàm/hằng số nào đó, rất có thể chỉ là khác biệt nhỏ về tên Yarn; mình đã kiểm tra các tên chính với bảng Yarn 1.21.11.
 
 ## Build bằng GitHub (không cần cài gì)
-1. `yarn_mappings` và `fabric_version` đã được điền sẵn trong `gradle.properties`.
+1. Điền `yarn_mappings` và `fabric_version` trong `gradle.properties` trước.
 2. Tạo repo mới trên GitHub, đẩy toàn bộ thư mục này lên (kể cả `.github`).
 3. Vào tab **Actions**, chờ workflow `build` chạy xong (vài phút).
 4. Mở lần chạy đó, mục **Artifacts** tải `SimpleESP-jar`, giải nén ra file `.jar`.
